@@ -19,3 +19,7 @@ https://claude.ai/chat
 https://chat.mistral.ai/cha
 
 https://huggingface.co/bigscience/bloom
+
+Pro:
+https://create.dibbly.com/prompts
+
